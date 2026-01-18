@@ -1,0 +1,325 @@
+{% extends 'base.html' %}
+
+{% block title %}Resume Templates - ResumeCraft{% endblock %}
+
+{% block content %}
+<!-- Navigation -->
+<nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16">
+      <div class="flex items-center">
+        <div class="flex-shrink-0 flex items-center">
+          <a href="{% url 'home' %}" class="text-2xl font-bold text-indigo-600">ResumeCraft</a>
+        </div>
+        <div class="hidden md:ml-10 md:flex md:space-x-8">
+          <a href="{% url 'home' %}#features" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Features</a>
+          <a href="{% url 'home' %}#templates" class="text-gray-900 border-b-2 border-indigo-500 px-3 py-2 text-sm font-medium">Templates</a>
+          <a href="{% url 'examples' %}" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Examples</a>
+          <a href="{% url 'about' %}" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">About</a>
+        </div>
+      </div>
+      <div class="flex items-center">
+        <div class="hidden md:flex md:items-center md:space-x-4">
+          <a href="{% url 'login' %}" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Sign in</a>
+          <a href="{% url 'core:register' %}" class="ml-4 inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 transition-colors">
+            Get Started
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="pt-24 pb-16 bg-gradient-to-br from-indigo-50 to-purple-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+        Professional Resume Templates
+      </h1>
+      <p class="text-xl text-gray-600 mb-8">
+        Choose from expertly designed templates that help you stand out in the job market
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Template Categories -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Find Your Perfect Template</h2>
+      <p class="text-lg text-gray-600">Designed by career experts for maximum impact</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Professional Template -->
+      <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+        <div class="h-48 bg-gradient-to-br from-indigo-600 to-purple-700 flex items-center justify-center relative">
+          <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+          <div class="relative z-10 text-center text-white">
+            <h3 class="text-2xl font-bold mb-2">Professional</h3>
+            <p class="text-indigo-100">Classic & Timeless</p>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800">
+              Most Popular
+            </span>
+            <span class="text-2xl font-bold text-gray-900">$0</span>
+          </div>
+          <p class="text-gray-600 mb-6">Perfect for corporate roles, finance, consulting, and traditional industries.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              ATS-optimized layout
+            </li>
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Clean typography
+            </li>
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Professional sections
+            </li>
+          </ul>
+          <a href="{% url 'core:register' %}" class="w-full inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700">
+            Use This Template
+          </a>
+        </div>
+      </div>
+      
+      <!-- Modern Template -->
+      <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+        <div class="h-48 bg-gradient-to-br from-blue-500 to-cyan-600 flex items-center justify-center relative">
+          <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+          <div class="relative z-10 text-center text-white">
+            <h3 class="text-2xl font-bold mb-2">Modern</h3>
+            <p class="text-blue-100">Fresh & Contemporary</p>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-blue-100 text-blue-800">
+              Trending
+            </span>
+            <span class="text-2xl font-bold text-gray-900">$0</span>
+          </div>
+          <p class="text-gray-600 mb-6">Ideal for tech, creative, and startup environments.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Contemporary design
+            </li>
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Visual hierarchy
+            </li>
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Color accents
+            </li>
+          </ul>
+          <a href="{% url 'core:register' %}" class="w-full inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700">
+            Use This Template
+          </a>
+        </div>
+      </div>
+      
+      <!-- Minimal Template -->
+      <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+        <div class="h-48 bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center relative">
+          <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+          <div class="relative z-10 text-center text-white">
+            <h3 class="text-2xl font-bold mb-2">Minimal</h3>
+            <p class="text-emerald-100">Simple & Elegant</p>
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-emerald-100 text-emerald-800">
+              Clean Design
+            </span>
+            <span class="text-2xl font-bold text-gray-900">$0</span>
+          </div>
+          <p class="text-gray-600 mb-6">Perfect for academics, researchers, and minimalist preferences.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Clean typography
+            </li>
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Ample white space
+            </li>
+            <li class="flex items-center">
+              <svg class="h-5 w-5 text-green-500 mr-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              Academic focus
+            </li>
+          </ul>
+          <a href="{% url 'core:register' %}" class="w-full inline-flex items-center justify-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-emerald-600 hover:bg-emerald-700">
+            Use This Template
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Template Features -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">All Templates Include</h2>
+      <p class="text-lg text-gray-600">Everything you need for a professional resume</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="text-center">
+        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+          <svg class="h-8 w-8 text-indigo-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold text-gray-900 mb-2">ATS Optimized</h3>
+        <p class="text-gray-600">Passes through Applicant Tracking Systems effortlessly</p>
+      </div>
+      
+      <div class="text-center">
+        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+          <svg class="h-8 w-8 text-indigo-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold text-gray-900 mb-2">PDF Export</h3>
+        <p class="text-gray-600">Download clean, professional PDF documents</p>
+      </div>
+      
+      <div class="text-center">
+        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+          <svg class="h-8 w-8 text-indigo-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold text-gray-900 mb-2">Easy Editing</h3>
+        <p class="text-gray-600">Intuitive interface makes updates simple</p>
+      </div>
+      
+      <div class="text-center">
+        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+          <svg class="h-8 w-8 text-indigo-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold text-gray-900 mb-2">Free Forever</h3>
+        <p class="text-gray-600">No subscriptions or hidden fees ever</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Preview Section -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">See It In Action</h2>
+      <p class="text-lg text-gray-600">Preview how your resume will look with different templates</p>
+    </div>
+    
+    <div class="bg-gray-50 rounded-2xl p-8 md:p-12">
+      <div class="max-w-4xl mx-auto">
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+          <div class="p-6 border-b border-gray-200">
+            <div class="flex items-center justify-between">
+              <div>
+                <h3 class="text-lg font-semibold text-gray-900">John Smith</h3>
+                <p class="text-gray-600">Senior Software Engineer</p>
+              </div>
+              <div class="text-right">
+                <p class="text-gray-600">john.smith@email.com</p>
+                <p class="text-gray-600">(555) 123-4567</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="text-sm font-semibold text-gray-900 uppercase tracking-wide mb-3">Experience</h4>
+                <div class="space-y-4">
+                  <div>
+                    <h5 class="font-medium text-gray-900">Senior Software Engineer</h5>
+                    <p class="text-gray-600">TechCorp • 2020 - Present</p>
+                    <p class="text-gray-500 text-sm mt-1">Led team of 8 developers...</p>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <h4 class="text-sm font-semibold text-gray-900 uppercase tracking-wide mb-3">Skills</h4>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Python</span>
+                  <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">React</span>
+                  <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">AWS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="text-center mt-8">
+          <a href="{% url 'core:register' %}" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 shadow-md hover:shadow-lg transition-all duration-200">
+            Create Your Resume
+            <svg class="ml-2 -mr-1 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="py-16 bg-gradient-to-br from-indigo-50 to-purple-50">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+    </div>
+    
+    <div class="space-y-6">
+      <div class="bg-white rounded-lg p-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-gray-900 mb-2">Can I switch templates after creating my resume?</h3>
+        <p class="text-gray-600">Yes! You can easily switch between templates at any time while keeping all your content intact.</p>
+      </div>
+      
+      <div class="bg-white rounded-lg p-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-gray-900 mb-2">Are these templates really free?</h3>
+        <p class="text-gray-600">Absolutely! All templates are completely free to use with no subscriptions or hidden fees.</p>
+      </div>
+      
+      <div class="bg-white rounded-lg p-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-gray-900 mb-2">Can I customize the templates?</h3>
+        <p class="text-gray-600">Yes, you can customize colors, fonts, spacing, and layout to match your personal preferences.</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

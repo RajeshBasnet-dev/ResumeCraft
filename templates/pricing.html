@@ -1,0 +1,125 @@
+{% extends 'marketing_base.html' %}
+
+{% block title %}Pricing - ResumeCraft{% endblock %}
+
+{% block main_content %}
+<div class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center">
+            <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Pricing</h2>
+            <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                Simple, transparent pricing
+            </p>
+            <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                Everything you need to build your career, completely free. No hidden fees, no subscriptions.
+            </p>
+        </div>
+
+        <div class="mt-16">
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white shadow-xl rounded-lg overflow-hidden">
+                    <div class="px-6 py-8 sm:p-10 sm:pb-6">
+                        <div class="flex justify-center">
+                            <span class="inline-flex items-center px-4 py-1 rounded-full text-sm font-semibold bg-indigo-100 text-indigo-800">
+                                Lifetime Free
+                            </span>
+                        </div>
+                        <div class="mt-4 flex justify-center text-5xl font-extrabold text-gray-900">
+                            <span>$0</span>
+                            <span class="text-xl font-medium text-gray-500">/forever</span>
+                        </div>
+                        <p class="mt-5 text-lg text-gray-500">
+                            Everything you need to create professional resumes and portfolios
+                        </p>
+                    </div>
+                    <div class="border-t border-gray-200 px-6 pt-10 pb-8 sm:px-10 sm:pt-10">
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <p class="ml-3 text-base text-gray-700">Unlimited resumes and portfolios</p>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <p class="ml-3 text-base text-gray-700">All professional templates</p>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <p class="ml-3 text-base text-gray-700">ATS-friendly PDF export</p>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <p class="ml-3 text-base text-gray-700">Custom portfolio domains</p>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <p class="ml-3 text-base text-gray-700">Offline access forever</p>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <svg class="h-6 w-6 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <p class="ml-3 text-base text-gray-700">No ads, no tracking</p>
+                            </li>
+                        </ul>
+                        <div class="mt-10">
+                            <div class="rounded-md shadow">
+                                <a href="{% url 'core:register' %}" class="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700">
+                                    Get Started
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 border-t border-gray-200 pt-16">
+            <div class="text-center">
+                <h3 class="text-lg font-medium text-gray-900">Frequently asked questions</h3>
+                <div class="mt-6 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                    <div>
+                        <h4 class="text-base font-medium text-gray-900">Is it really free?</h4>
+                        <p class="mt-2 text-sm text-gray-500">
+                            Yes! ResumeCraft is completely free to use. We believe professional tools should be accessible to everyone.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="text-base font-medium text-gray-900">Do I need internet access?</h4>
+                        <p class="mt-2 text-sm text-gray-500">
+                            Once installed, everything works offline. You only need internet to initially download the software.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="text-base font-medium text-gray-900">Is my data secure?</h4>
+                        <p class="mt-2 text-sm text-gray-500">
+                            Your data stays on your machine. We don't collect personal information or sell your data to third parties.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

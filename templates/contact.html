@@ -1,0 +1,117 @@
+{% extends 'marketing_base.html' %}
+
+{% block title %}Contact - ResumeCraft{% endblock %}
+
+{% block main_content %}
+<div class="py-12 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:text-center">
+            <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Contact Us</h2>
+            <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                Get in touch
+            </p>
+            <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                Have questions or feedback? We'd love to hear from you.
+            </p>
+        </div>
+
+        <div class="mt-16">
+            <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
+                <div>
+                    <h3 class="text-lg font-medium text-gray-900">Support Information</h3>
+                    <p class="mt-4 text-base text-gray-500">
+                        ResumeCraft is a self-hosted application. Since everything runs locally on your machine, 
+                        support is provided through our documentation and community channels.
+                    </p>
+                    
+                    <div class="mt-8 space-y-6">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-base text-gray-500">
+                                    <strong>Email:</strong> support@resumecraft.example
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-base text-gray-500">
+                                    <strong>GitHub:</strong> github.com/resumecraft
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <svg class="h-6 w-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+                                </svg>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-base text-gray-500">
+                                    <strong>Community:</strong> Discord server
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-medium text-gray-900">Feedback & Suggestions</h3>
+                    <p class="mt-4 text-base text-gray-500">
+                        We value your feedback and suggestions for improving ResumeCraft. Since this is an 
+                        open-source project, you can contribute directly through our GitHub repository.
+                    </p>
+                    
+                    <div class="mt-8 space-y-6">
+                        <div class="bg-gray-50 rounded-lg p-6">
+                            <h4 class="text-base font-medium text-gray-900">Report Issues</h4>
+                            <p class="mt-2 text-sm text-gray-500">
+                                Found a bug or have a feature request? Open an issue on our GitHub repository.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-gray-50 rounded-lg p-6">
+                            <h4 class="text-base font-medium text-gray-900">Contribute</h4>
+                            <p class="mt-2 text-sm text-gray-500">
+                                Want to help improve ResumeCraft? Check out our contribution guidelines on GitHub.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-gray-50 rounded-lg p-6">
+                            <h4 class="text-base font-medium text-gray-900">Documentation</h4>
+                            <p class="mt-2 text-sm text-gray-500">
+                                Comprehensive guides and tutorials are available in our documentation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-16 bg-indigo-50 rounded-lg p-8">
+            <div class="text-center">
+                <h3 class="text-lg font-medium text-indigo-900">Ready to get started?</h3>
+                <p class="mt-2 text-indigo-700">
+                    Join thousands of professionals using ResumeCraft for their career advancement
+                </p>
+                <div class="mt-6">
+                    <a href="{% url 'core:register' %}" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-indigo-600 hover:bg-indigo-700">
+                        Create Your Account
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

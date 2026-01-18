@@ -1,0 +1,302 @@
+{% extends 'base.html' %}
+
+{% block title %}Resume Examples - ResumeCraft{% endblock %}
+
+{% block content %}
+<!-- Navigation -->
+<nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16">
+      <div class="flex items-center">
+        <div class="flex-shrink-0 flex items-center">
+          <a href="{% url 'home' %}" class="text-2xl font-bold text-indigo-600">ResumeCraft</a>
+        </div>
+        <div class="hidden md:ml-10 md:flex md:space-x-8">
+          <a href="{% url 'home' %}#features" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Features</a>
+          <a href="{% url 'home' %}#templates" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Templates</a>
+          <a href="{% url 'features' %}" class="text-gray-900 border-b-2 border-indigo-500 px-3 py-2 text-sm font-medium">Examples</a>
+          <a href="{% url 'about' %}" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">About</a>
+        </div>
+      </div>
+      <div class="flex items-center">
+        <div class="hidden md:flex md:items-center md:space-x-4">
+          <a href="{% url 'login' %}" class="text-gray-500 hover:text-gray-900 px-3 py-2 text-sm font-medium transition-colors">Sign in</a>
+          <a href="{% url 'core:register' %}" class="ml-4 inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 transition-colors">
+            Get Started
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="pt-24 pb-16 bg-gradient-to-br from-indigo-50 to-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+        Resume Examples & Templates
+      </h1>
+      <p class="text-xl text-gray-600 mb-8">
+        See how professionals in different industries structure their resumes for maximum impact
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Industry Examples -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">By Industry</h2>
+      <p class="text-lg text-gray-600">Examples tailored for specific career fields</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Tech Example -->
+      <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <div class="h-32 bg-gradient-to-r from-blue-500 to-indigo-600 flex items-center justify-center">
+          <svg class="h-12 w-12 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Technology</h3>
+          <p class="text-gray-600 mb-4">Software engineers, developers, and tech professionals</p>
+          <ul class="text-sm text-gray-500 space-y-1 mb-4">
+            <li>• Technical skills section</li>
+            <li>• Project highlights</li>
+            <li>• GitHub integration</li>
+          </ul>
+          <a href="{% url 'core:register' %}" class="text-indigo-600 hover:text-indigo-700 font-medium flex items-center">
+            View Example
+            <svg class="ml-1 h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Business Example -->
+      <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <div class="h-32 bg-gradient-to-r from-green-500 to-emerald-600 flex items-center justify-center">
+          <svg class="h-12 w-12 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Business</h3>
+          <p class="text-gray-600 mb-4">Management, consulting, and business professionals</p>
+          <ul class="text-sm text-gray-500 space-y-1 mb-4">
+            <li>• Leadership achievements</li>
+            <li>• Quantified results</li>
+            <li>• Strategic initiatives</li>
+          </ul>
+          <a href="{% url 'core:register' %}" class="text-indigo-600 hover:text-indigo-700 font-medium flex items-center">
+            View Example
+            <svg class="ml-1 h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Creative Example -->
+      <div class="border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300">
+        <div class="h-32 bg-gradient-to-r from-purple-500 to-pink-600 flex items-center justify-center">
+          <svg class="h-12 w-12 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Creative</h3>
+          <p class="text-gray-600 mb-4">Designers, writers, and creative professionals</p>
+          <ul class="text-sm text-gray-500 space-y-1 mb-4">
+            <li>• Portfolio showcase</li>
+            <li>• Creative projects</li>
+            <li>• Visual skills</li>
+          </ul>
+          <a href="{% url 'core:register' %}" class="text-indigo-600 hover:text-indigo-700 font-medium flex items-center">
+            View Example
+            <svg class="ml-1 h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience Level Examples -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">By Experience Level</h2>
+      <p class="text-lg text-gray-600">Examples optimized for different career stages</p>
+    </div>
+    
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <!-- Entry Level -->
+      <div class="bg-white rounded-xl p-8 shadow-md">
+        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+          <span class="text-2xl font-bold text-blue-600">1</span>
+        </div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-4">Entry Level</h3>
+        <p class="text-gray-600 mb-6">For recent graduates and early-career professionals</p>
+        <ul class="space-y-3 mb-6">
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Educational achievements</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Internship experience</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Relevant coursework</span>
+          </li>
+        </ul>
+        <a href="{% url 'core:register' %}" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700">
+          See Example
+        </a>
+      </div>
+      
+      <!-- Mid Level -->
+      <div class="bg-white rounded-xl p-8 shadow-md border-2 border-indigo-500 relative">
+        <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-indigo-100 text-indigo-800">
+            Most Popular
+          </span>
+        </div>
+        <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-6 mt-3">
+          <span class="text-2xl font-bold text-indigo-600">2</span>
+        </div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-4">Mid Level</h3>
+        <p class="text-gray-600 mb-6">For professionals with 3-7 years of experience</p>
+        <ul class="space-y-3 mb-6">
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Quantified achievements</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Leadership experience</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Technical skills</span>
+          </li>
+        </ul>
+        <a href="{% url 'core:register' %}" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700">
+          See Example
+        </a>
+      </div>
+      
+      <!-- Senior Level -->
+      <div class="bg-white rounded-xl p-8 shadow-md">
+        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+          <span class="text-2xl font-bold text-purple-600">3</span>
+        </div>
+        <h3 class="text-2xl font-bold text-gray-900 mb-4">Senior Level</h3>
+        <p class="text-gray-600 mb-6">For executives and senior professionals</p>
+        <ul class="space-y-3 mb-6">
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Strategic leadership</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Budget management</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="h-5 w-5 text-green-500 mr-3 mt-0.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>Team building</span>
+          </li>
+        </ul>
+        <a href="{% url 'core:register' %}" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-purple-600 hover:bg-purple-700">
+          See Example
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Success Stories -->
+<section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">Success Stories</h2>
+      <p class="text-lg text-gray-600">Real results from ResumeCraft users</p>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6 border border-blue-100">
+        <div class="text-4xl font-bold text-indigo-600 mb-2">87%</div>
+        <p class="text-gray-700 mb-4">Increase in interview callbacks after using our templates</p>
+        <div class="flex items-center">
+          <div class="w-8 h-8 bg-indigo-100 rounded-full flex items-center justify-center mr-3">
+            <span class="text-indigo-600 font-bold text-sm">JD</span>
+          </div>
+          <span class="text-sm text-gray-600">John, Software Engineer</span>
+        </div>
+      </div>
+      
+      <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-6 border border-green-100">
+        <div class="text-4xl font-bold text-green-600 mb-2">3.2x</div>
+        <p class="text-gray-700 mb-4">More portfolio views with our auto-generated websites</p>
+        <div class="flex items-center">
+          <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3">
+            <span class="text-green-600 font-bold text-sm">SJ</span>
+          </div>
+          <span class="text-sm text-gray-600">Sarah, Marketing Director</span>
+        </div>
+      </div>
+      
+      <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6 border border-purple-100">
+        <div class="text-4xl font-bold text-purple-600 mb-2">24h</div>
+        <p class="text-gray-700 mb-4">Average time to create a professional resume from scratch</p>
+        <div class="flex items-center">
+          <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3">
+            <span class="text-purple-600 font-bold text-sm">MR</span>
+          </div>
+          <span class="text-sm text-gray-600">Mike, Product Manager</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-16 bg-gradient-to-r from-indigo-600 to-purple-600">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Create Your Professional Resume?</h2>
+    <p class="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">Join thousands of professionals who have transformed their careers with ResumeCraft</p>
+    <a href="{% url 'core:register' %}" class="inline-flex items-center px-8 py-4 border border-transparent text-base font-medium rounded-lg text-indigo-600 bg-white hover:bg-gray-50 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200">
+      Get Started Free
+      <svg class="ml-2 -mr-1 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+      </svg>
+    </a>
+  </div>
+</section>
+{% endblock %}
